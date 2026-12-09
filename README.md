@@ -43,8 +43,6 @@ Each solution includes:
 
 📂 Project Structure
 
-📂 Project Structure
-
 Python_DSA/
 
 │
@@ -70,6 +68,16 @@ Python_DSA/
 - DSA_Python_Answers-1.pdf – Contains the first part of the Python solutions.
 - DSA_Python_Answers-2.pdf – Contains the remaining Python solutions.
 - README.md – Provides project information, objectives, topics, and instructions.
+
+## 📚 DSA Questions & Solutions
+
+You can access the complete collection of DSA questions and Python solutions below:
+
+1. 📘 [DSA Questions – 500 Problems](DSA_Python_Questions.pdf)
+2. 🐍 [DSA Python Solutions – Part 1](DSA_Python_Answers-1.pdf)
+3. 🐍 [DSA Python Solutions – Part 2](DSA_Python_Answers-2.pdf)
+
+Click on any PDF link to view the document directly.
 
 💻 Technologies Used
 
