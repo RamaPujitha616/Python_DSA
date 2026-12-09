@@ -73,7 +73,7 @@ Python_DSA/
 
 You can access the complete collection of DSA questions and Python solutions below:
 
-1. 📘 [DSA Questions – 500 Problems](DSA_Python_Questions.pdf)
+1. 📘 [DSA Questions – 100 Problems](DSA_Python_Questions.pdf)
 2. 🐍 [DSA Python Solutions – Part 1](DSA_Python_Answers-1.pdf)
 3. 🐍 [DSA Python Solutions – Part 2](DSA_Python_Answers-2.pdf)
 
