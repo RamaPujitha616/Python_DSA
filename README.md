@@ -52,8 +52,6 @@ Python_DSA/
 
 │   └── README.md
 
-│
-
 ├── DSA_Python_Questions.pdf
 │
 
