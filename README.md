@@ -46,16 +46,23 @@ Each solution includes:
 📂 Project Structure
 
 Python_DSA/
+
 │
 ├── PDFs/
+
 │   └── README.md
+
 │
+
 ├── DSA_Python_Questions.pdf
 │
+
 ├── DSA_Python_Answers-1.pdf
 │
+
 ├── DSA_Python_Answers-2.pdf
 │
+
 └── README.md
 
 📁 Folder Description
