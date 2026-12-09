@@ -79,6 +79,27 @@ You can access the complete collection of DSA questions and Python solutions bel
 
 Click on any PDF link to view the document directly.
 
+## 📈 My DSA Progress
+I am consistently practicing Data Structures and Algorithms using Python to improve my problem-solving and coding skills.
+
+### Topics Covered
+
+- [ ] Arrays
+- [ ] Strings
+- [ ] Searching and Sorting
+- [ ] Hashing
+- [ ] Two Pointers
+- [ ] Sliding Window
+- [ ] Linked Lists
+- [ ] Stacks and Queues
+- [ ] Binary Trees
+- [ ] Binary Search Trees
+- [ ] Heaps
+- [ ] Graphs
+- [ ] Dynamic Programming
+- [ ] Greedy Algorithms
+- [ ] Backtracking
+
 💻 Technologies Used
 
 - Programming Language: Python 3
