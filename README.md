@@ -43,33 +43,28 @@ Each solution includes:
 
 📂 Project Structure
 
-Python_DSA/
+📂 Project Structure
 
+Python_DSA/
 │
 ├── PDFs/
-
-│          └── README.md
-
-
+│   └── README.md
 │
-── DSA_Python_Questions.pdf
+├── DSA_Python_Questions.pdf
 │
-
-── DSA_Python_Answers-1.pdf
+├── DSA_Python_Answers-1.pdf
 │
-
-── DSA_Python_Answers-2.pdf
-
+├── DSA_Python_Answers-2.pdf
 │
-
 └── README.md
 
-📄 Project Files
+📁 Folder Description
 
-File| Description
-DSA_Python_Questions.pdf| Collection of DSA questions
-DSA_Python_Answers-1.pdf| Solutions with Python code and explanations
-DSA_Python_Answers-2.pdf| Continuation of the solutions
+- PDFs/ – Contains documentation related to the PDF collection.
+- DSA_Python_Questions.pdf – Contains the DSA questions.
+- DSA_Python_Answers-1.pdf – Contains the first part of the Python solutions.
+- DSA_Python_Answers-2.pdf – Contains the remaining Python solutions.
+- README.md – Provides project information, objectives, topics, and instructions.
 
 💻 Technologies Used
 
